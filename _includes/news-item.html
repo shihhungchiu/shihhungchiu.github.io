@@ -1,10 +1,10 @@
 {% assign t = include.item.title %}{% assign x = include.item.text %}{% if page.lang == "zh-Hant" %}{% assign t = include.item.title_zh | default: t %}{% assign x = include.item.text_zh | default: x %}{% endif %}{% assign v = include.item.venue %}{% assign k = site.data.news_types[include.item.type] %}{% assign l = k.en %}{% if page.lang == "zh-Hant" %}{% assign v = include.item.venue_zh | default: v %}{% assign l = k.zh %}{% endif %}
-<article class="news">
+<article class="news{% if include.images %} pic{% endif %}">
   <p class="date">{{ include.item.date }}</p>
   <div>
     {% if l %}<p class="kind"><span class="tag {{ include.item.type }}">{{ l }}</span>{% if v %} <span>{{ v }}</span>{% endif %}</p>{% endif %}
     <h3>{% if include.item.link %}<a href="{{ include.item.link }}">{{ t }}</a>{% else %}{{ t }}{% endif %}</h3>
     <p>{{ x }}</p>
-    {% if include.item.image and include.images %}<img src="{{ '/assets/img/' | append: include.item.image | relative_url }}" alt="" loading="lazy">{% endif %}
   </div>
+  {% if include.item.image and include.images %}<img src="{{ '/assets/img/' | append: include.item.image | relative_url }}" alt="{{ include.item.image_alt }}"{% if include.item.image_alt %} title="{{ include.item.image_alt }}"{% endif %} width="600" height="400" loading="lazy">{% endif %}
 </article>

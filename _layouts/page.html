@@ -1,5 +1,5 @@
 ---
 layout: default
 ---
-<div class="head"><div class="wrap"><h1>{{ page.title }}</h1>{% if page.lead %}<p>{{ page.lead }}</p>{% endif %}</div></div>
+<div class="head"><div class="wrap"><h1>{{ page.title }}</h1>{% if page.lead %}<p>{{ page.lead }}</p>{% endif %}{% if page.jump %}<nav class="jump" aria-label="{{ page.jump_label }}">{% for j in page.jump %}<a href="#{{ j.id }}">{{ j.name }}</a>{% endfor %}</nav>{% endif %}</div></div>
 <div class="wrap body {{ page.class }}">{{ content }}</div>

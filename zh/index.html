@@ -18,7 +18,7 @@ lang: zh-Hant
       <p class="big">我們以土木工程的專業知識為基礎，結合先進感測技術、實驗研究、數值模擬與資料科學，深入探討基礎設施的工程行為，因應設施老化與天然災害所帶來的挑戰，推動智慧且具韌性的基礎設施系統發展。</p>
     </div>
     <div>
-      <h2>研究興趣</h2>
+      <h2>專長</h2>
       <ul class="plain">
         <li>分布式光纖監測</li>
         <li>大地工程與地下基礎設施</li>
@@ -33,7 +33,7 @@ lang: zh-Hant
 <div class="wrap">
   <section class="sec">
     <h2>最新消息</h2>
-    {% for item in site.data.news limit:4 %}{% include news-item.html item=item %}{% endfor %}
+    {% for item in site.data.news limit:4 %}{% include news-item.html item=item images=true %}{% endfor %}
     <p class="more"><a href="{{ '/zh/news/' | relative_url }}">查看所有消息</a></p>
   </section>
 </div>

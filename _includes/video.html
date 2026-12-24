@@ -1,4 +1,4 @@
 <figure class="{{ include.class }}">
-  <video controls muted loop playsinline preload="none" aria-label="{{ include.label }}" src="{{ '/assets/video/' | append: include.file | relative_url }}" poster="{{ '/assets/video/' | append: include.file | replace: '.mp4', '.jpg' | relative_url }}"></video>
+  <video width="1136" height="540" controls muted loop playsinline preload="none" aria-label="{{ include.label }}" src="{{ '/assets/video/' | append: include.file | relative_url }}" poster="{{ '/assets/video/' | append: include.file | replace: '.mp4', '.jpg' | relative_url }}"></video>
   <figcaption>{{ include.caption }}</figcaption>
 </figure>

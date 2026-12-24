@@ -3,7 +3,7 @@
 #       (the labels are in news_types.yml)
 # venue: the journal, conference or organization, shown beside the label
 # title: what the work is about, without the journal or conference name
-# Optional: venue, link, image (a file name inside assets/img/) and the Chinese
+# Optional: venue, link, image (a file inside assets/img/, shown 3:2 on the News page) and the Chinese
 # lines (title_zh, text_zh, venue_zh). English is shown when Chinese is missing.
 - date: Nov 2026
   type: journal
@@ -13,6 +13,7 @@
   title_zh: 以自來水管線感測斷層活動
   text_zh: 說明如何將重要的自來水管線轉化為斷層活動的感測器。
   link: https://doi.org/10.1029/2026gl123978
+  image: news/fault-strain.jpg
 - date: Oct 2026
   type: journal
   venue: Engineering Structures
@@ -21,6 +22,8 @@
   title_zh: 管線接頭先彎後拉的力學行為
   text_zh: 探討耐地盤變形的延性鑄鐵管線接頭，在先受彎、再受軸向拉拔時的力學行為。
   link: https://doi.org/10.1016/j.engstruct.2026.123952
+  image: news/bend-pull-fig12.jpg
+  image_alt: From Fig. 12 of Zhang et al., Engineering Structures
 - date: Sep 2026
   type: conference
   venue: Procedia Structural Integrity
@@ -29,6 +32,8 @@
   title_zh: 以光纖量測行進中車輛的重量
   text_zh: 利用道路沿線的分布式聲波感測，估算行進中車輛的重量。
   link: https://doi.org/10.1016/j.prostr.2026.08.022
+  image: news/weigh-fig2.jpg
+  image_alt: Fig. 2 of Jasiak et al. (2026), CC BY-NC-ND 4.0
 - date: Jul 2026
   type: award
   venue: Journal of Water Resources Planning and Management
@@ -36,6 +41,7 @@
   text: The ASCE journal made our work an Editor's Choice selection.
   title_zh: 獲選為 Editor’s Choice
   text_zh: 研究成果獲美國土木工程師學會（ASCE）期刊選為 Editor’s Choice。
+  image: news/award.svg
 - date: Jul 2026
   type: journal
   venue: Journal of Water Resources Planning and Management
@@ -44,6 +50,8 @@
   title_zh: 配水系統隔離閥的維護優先順序
   text_zh: 探討如何排定配水系統隔離閥的維護優先順序。
   link: https://doi.org/10.1061/jwrmd5.wreng-7240
+  image: news/valves-fig2.png
+  image_alt: Fig. 2(a) of Wu, Chiu and Soga (2026)
 - date: Dec 2025
   type: journal
   venue: Mechanical Systems and Signal Processing
@@ -52,6 +60,8 @@
   title_zh: 分布式光纖形狀感測
   text_zh: 以 Cosserat rod 理論建立形狀感測模型，並進行隨機分析。
   link: https://doi.org/10.1016/j.ymssp.2025.113457
+  image: news/shape-fig17.jpg
+  image_alt: From Fig. 17 of Yang et al. (2025), CC BY 4.0
 - date: Nov 2025
   type: talk
   venue: 13th Water System Seismic Conference
@@ -60,6 +70,7 @@
   title_zh: 跨斷層管線監測
   text_zh: 邱仕鴻與 Maksymilian Jasiak 共同報告和 East Bay Municipal Utility District 合作的研究，以分布式光纖量測跨斷層管線的應變與溫度。
   link: https://smartinfrastructure.berkeley.edu/maksymilian-jasiak-and-shih-hung-chiu-present-at-13th-wssc-at-ntu-in-taipei-taiwan/
+  image: news/wssc.jpg
 - date: Oct 2025
   type: project
   venue: Caltrans, Los Angeles area
@@ -68,6 +79,7 @@
   title_zh: 光纖地錨應用於兩處公路工程
   text_zh: 邱仕鴻與 Gyubeom Shin、Maksymilian Jasiak 於洛杉磯附近參與 16 支地錨的安裝與載重試驗，這是內含光纖的 SmART Strand 鋼絞線首次應用於北美的大地工程地錨。
   link: https://smartinfrastructure.berkeley.edu/gyubeom-shin-shih-hung-chiu-and-maksymilian-jasiak-deploy-fiber-optic-ground-anchors-on-caltrans-projects-near-los-angeles/
+  image: news/anchors-la.jpg
 - date: Sep 2025
   type: talk
   venue: SHMII-13, Graz, Austria
@@ -76,6 +88,7 @@
   title_zh: 以聲波感測偵測管線異常
   text_zh: 由 Maksymilian Jasiak 報告與邱仕鴻、Jaewon Saw 的合作研究，以分布式聲波感測偵測自來水管線的流量變化、壓力暫態與漏水。
   link: https://smartinfrastructure.berkeley.edu/maksymilian-jasiak-presents-at-shmii-13-at-tu-graz/
+  image: news/shmii.jpg
 - date: Aug 2025
   type: talk
   venue: IMAGE '25, Houston
@@ -84,6 +97,7 @@
   title_zh: 以聲波感測監測道路與管線
   text_zh: 由 Jaewon Saw 受邀演講，介紹與 Maksymilian Jasiak、邱仕鴻及 Kenichi Soga 以分布式聲波感測監測道路與管線的合作研究。
   link: https://smartinfrastructure.berkeley.edu/jaewon-saw-presents-invited-talk-at-image25/
+  image: news/image25.jpg
 - date: May 2025
   type: award
   venue: American Water Works Association
@@ -91,6 +105,7 @@
   text: Awarded to Shih-Hung Chiu by the American Water Works Association.
   title_zh: AWWA Golden State Water Company 獎學金
   text_zh: 由美國自來水協會（AWWA）頒發給邱仕鴻。
+  image: news/award.svg
 - date: May 2025
   type: feature
   venue: Berkeley Center for Smart Infrastructure
@@ -99,6 +114,7 @@
   title_zh: 大眾運輸機構如何採用新科技
   text_zh: 研究探討如何運用數位化的會議紀錄與影片，了解加州大眾運輸機構採用新科技的決策過程。
   link: https://smartinfrastructure.berkeley.edu/uc-berkeley-researchers-consult-firmographs-data-to-understand-transit-innovation/
+  image: news/transit.jpg
 - date: Apr 2025
   type: journal
   venue: Tunnelling and Underground Space Technology
@@ -107,6 +123,7 @@
   title_zh: 鎖定環塊對耐震管線接頭行為的影響
   text_zh: 探討延性鑄鐵自來水管線接頭受拉與受彎時，鎖定環塊所扮演的角色。
   link: https://doi.org/10.1016/j.tust.2025.106378
+  image: news/joint-model.jpg
 - date: Feb 2025
   type: award
   venue: Silicon Valley Engineering Council
@@ -114,6 +131,7 @@
   text: Awarded to Shih-Hung Chiu by the Silicon Valley Engineering Council.
   title_zh: Silicon Valley Engineering Council 教育獎
   text_zh: 由 Silicon Valley Engineering Council 頒發給邱仕鴻。
+  image: news/award.svg
 - date: Feb 2025
   type: conference
   venue: Geotechnical Frontiers 2025
@@ -122,6 +140,7 @@
   title_zh: 管線斷層錯動試驗設計
   text_zh: 論文介紹 Berkeley Center for Smart Infrastructure 大型斷層砂箱試驗的光纖監測系統。
   link: https://doi.org/10.1061/9780784485996.055
+  image: news/split-basin-full.jpg
 - date: Feb 2025
   type: conference
   venue: Geotechnical Frontiers 2025
@@ -130,6 +149,7 @@
   title_zh: 新型光纖地錨
   text_zh: 論文介紹內嵌分布式光纖感測的新型地錨之開發。
   link: https://doi.org/10.1061/9780784485965.019
+  image: news/anchor-cart.jpg
 - date: Jan 2025
   type: journal
   venue: "Environment and Planning B: Urban Analytics and City Science"
@@ -138,6 +158,7 @@
   title_zh: 以文字資料研究科技採用
   text_zh: 比較問卷調查與公開會議紀錄、影片，用於研究加州大眾運輸機構如何採用新科技。
   link: https://doi.org/10.1177/23998083241311039
+  image: news/text-data.svg
 - date: Aug 2024
   type: conference
   venue: Pipelines 2024
@@ -145,6 +166,7 @@
   text: The papers cover earthquake-resistant pipe joint performance, pipe failure prediction, and fiber-optic monitoring of HDPE pipelines at a fault crossing.
   title_zh: 三篇管線性能、破壞與監測論文
   text_zh: 主題包括耐震管線接頭性能、管線破壞機率模型，以及跨斷層 HDPE 管線的光纖監測。
+  image: risk-map-wide.svg
 - date: Jun 2024
   type: conference
   venue: Japanese Geotechnical Society Special Publication
@@ -153,6 +175,7 @@
   title_zh: 大口徑管線接頭試驗
   text_zh: 以分布式光纖感測評估大口徑延性鑄鐵管接頭承受橫向載重的反應。
   link: https://doi.org/10.3208/jgssp.v10.OS-32-04
+  image: news/large-joint.jpg
 - date: Jun 2024
   type: event
   venue: AWWA ACE24
@@ -161,6 +184,7 @@
   title_zh: 機器人展示
   text_zh: 邱仕鴻與 Berkeley Center for Smart Infrastructure 團隊在美國自來水協會年會中展示機器人 Spot。
   link: https://smartinfrastructure.berkeley.edu/csi-team-at-awwa-ace24-conference/
+  image: news/ace24-team.jpg
 - date: Apr 2024
   type: award
   venue: Utility Engineering and Surveying Institute
@@ -168,6 +192,7 @@
   text: Awarded to Shih-Hung Chiu by the Utility Engineering and Surveying Institute.
   title_zh: Utility Engineering and Surveying Institute 學生獎學金
   text_zh: 由 Utility Engineering and Surveying Institute 頒發給邱仕鴻。
+  image: news/award.svg
 - date: Jan 2024
   type: workshop
   venue: Berkeley Center for Smart Infrastructure
@@ -176,3 +201,4 @@
   title_zh: 智慧城市科技採用
   text_zh: 三位加州州眾議員參訪 Berkeley Center for Smart Infrastructure 期間，邱仕鴻與 Alison Post 在中心的研討會上報告智慧城市科技採用研究。
   link: https://smartinfrastructure.berkeley.edu/visit-by-state-assembly-members-buffy-wicks-pilar-schiavo-and-juan-alanis/
+  image: news/workshop.jpg

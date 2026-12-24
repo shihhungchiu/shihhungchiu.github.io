@@ -3,61 +3,70 @@ layout: page
 title: 研究
 permalink: /zh/research/
 lang: "zh-Hant"
+jump_label: 研究主題
+jump:
+  - {id: underground, name: 地下基礎設施力學與韌性}
+  - {id: sensing, name: 分布式光纖感測與現地監測}
+  - {id: leaks, name: 管線漏水偵測}
+  - {id: traffic, name: 都市感測與智慧城市}
+  - {id: assets, name: 資料科學與基礎設施資產管理}
 ---
-<section class="theme" id="underground">
+<section class="theme">
   <div>
-    <div class="theme-title"><h2>地下基礎設施力學與韌性 <span lang="en">Underground infrastructure mechanics and resilience</span></h2></div>
+    <div class="theme-title"><h2 id="underground">地下基礎設施力學與韌性 <span lang="en">Underground infrastructure mechanics and resilience</span></h2></div>
     <p>本研究探討地下基礎設施受地盤變形及地質災害影響時的力學行為與破壞機制，結合實尺寸試驗、分布式光纖感測與數值模擬，分析土壤與結構物之間的互制行為，評估設施的變形能力，以提升地下基礎設施的韌性。實尺寸試驗於加州大學柏克萊分校 <a href="https://smartinfrastructure.berkeley.edu/">Center for Smart Infrastructure</a> 進行。</p>
   </div>
   <div><p class="refs"><a href="{{ '/zh/publications/' | relative_url }}#reports">試驗報告</a></p>{% include papers.html dois="10.1016/j.tust.2025.106378 10.1016/j.engstruct.2026.123952 10.1061/9780784485583.028 10.3208/jgssp.v10.OS-32-04" %}</div>
   <div class="wide three">
-    <div><img src="{{ '/assets/img/test-rig.jpg' | relative_url }}" alt="於 Berkeley Center for Smart Infrastructure 實驗場進行的 24 吋管線四點彎曲試驗。" loading="lazy"><h3>實尺寸試驗</h3></div>
-    <div><img src="{{ '/assets/img/pipe-fiber.jpg' | relative_url }}" alt="試驗前的 36 吋管線接頭，光纖沿管線縱向與環向佈設。" loading="lazy"><h3>光纖應變感測</h3></div>
-    <div><video controls muted loop playsinline preload="none" aria-label="管線接頭受彎曲作用至破壞的有限元素模擬" src="{{ '/assets/video/joint-simulation.mp4' | relative_url }}" poster="{{ '/assets/video/joint-simulation.jpg' | relative_url }}"></video><h3>有限元素模擬</h3></div>
+    <div><img src="{{ '/assets/img/test-rig.jpg' | relative_url }}" width="1260" height="600" alt="於 Berkeley Center for Smart Infrastructure 實驗場進行的 24 吋管線四點彎曲試驗。"><h3>實尺寸試驗</h3></div>
+    <div><img src="{{ '/assets/img/pipe-fiber.jpg' | relative_url }}" width="1354" height="562" alt="試驗前的 36 吋管線接頭，光纖沿管線縱向與環向佈設。"><h3>光纖應變感測</h3></div>
+    <div><video width="1200" height="571" controls muted loop playsinline preload="none" aria-label="管線接頭受彎曲作用至破壞的有限元素模擬" src="{{ '/assets/video/joint-simulation.mp4' | relative_url }}" poster="{{ '/assets/video/joint-simulation.jpg' | relative_url }}"></video><h3>有限元素模擬</h3></div>
   </div>
   <div>
     <h3>地下管線跨斷層試驗</h3>
     <p>單一接頭試驗主要用於了解接頭本身的力學行為，而大型斷層砂箱試驗（Split-Basin Test）則著重於地下管線系統在斷層錯動下的整體反應。試驗將具接頭且承受內水壓的管線埋設於兩座大型砂箱中，以砂箱的相對位移模擬走向滑移斷層的錯動，並結合分布式光纖感測及接頭量測，分析管線變形、各接頭的位移分配，以及土壤與管線之間的互制行為。</p>
     <p class="refs"><a href="https://smartinfrastructure.berkeley.edu/earthquake-resistant-ductile-iron-pipe-system-tested-for-fault-rupture-interaction/">試驗照片</a></p>{% include papers.html dois="10.1061/9780784485996.055" %}
   </div>
-  <figure><img src="{{ '/assets/img/split-basin-model.png' | relative_url }}" alt="斷層砂箱試驗裝置的 3D 模型：黑色管線穿過固定箱體與由四支致動器推動的移動箱體" loading="lazy"><figcaption>斷層砂箱試驗裝置。四支致動器（綠）推動移動箱體（藍），<br>使其與固定箱體（橘）錯動，管線（黑）隨之變形。ERDIP 為耐震延性鑄鐵管。</figcaption></figure>
+  <figure><img src="{{ '/assets/img/split-basin-model.png' | relative_url }}" width="1280" height="740" alt="斷層砂箱試驗裝置的 3D 模型：黑色管線穿過固定箱體與由四支致動器推動的移動箱體"><figcaption>斷層砂箱試驗裝置。四支致動器（綠）推動移動箱體（藍），<br>使其與固定箱體（橘）錯動，管線（黑）隨之變形。ERDIP 為耐震延性鑄鐵管。</figcaption></figure>
 </section>
-<section class="theme" id="sensing">
-  <div class="wide theme-title"><h2>分布式光纖感測與現地監測 <span lang="en">Distributed fiber-optic sensing and field monitoring</span></h2><p>本研究著重於分布式光纖感測技術的發展與現地工程應用，透過感測系統設計、現地儀器佈設及資料判釋，掌握基礎設施在實際工程環境中的行為，並探討如何因應施工條件、感測器安裝及長期監測等實務限制，提升感測技術的現地適用性。</p></div>
-  <div class="side"><img src="{{ '/assets/img/ground-anchor.jpg' | relative_url }}" alt="地錨鋼絞線旁的光纖量測設備" loading="lazy"><div><h3>地錨光纖監測</h3><p>透過埋設於地錨內部的光纖量測沿線應變分布，探討鋼絞線、灌漿體與周遭地盤之間的荷重傳遞機制。研究團隊於洛杉磯附近兩處公路工程進行光纖地錨的現地安裝與載重試驗，共計 16 支地錨。</p></div><p class="refs"><a href="https://smartinfrastructure.berkeley.edu/gyubeom-shin-shih-hung-chiu-and-maksymilian-jasiak-deploy-fiber-optic-ground-anchors-on-caltrans-projects-near-los-angeles/">Caltrans 工程</a></p>{% include papers.html dois="10.1061/9780784485965.019" %}</div>
-  <div class="side"><img src="{{ '/assets/img/trench.jpg' | relative_url }}" alt="管溝內沿自來水管線佈設的光纖" loading="lazy"><div><h3>自來水管線監測</h3><p>於柏克萊 Hayward 斷層帶新設耐震自來水管線的施工過程中，將光纖分別固定於管線表面及佈設於管溝內，以評估不同光纖配置方式在現地環境中的感測成效。</p></div><p class="refs"><a href="https://smartinfrastructure.berkeley.edu/dfos-water-pipeline-installation-in-hayward-fault-zone/">現地佈設介紹</a></p></div>
+<section class="theme">
+  <div class="wide theme-title"><h2 id="sensing">分布式光纖感測與現地監測 <span lang="en">Distributed fiber-optic sensing and field monitoring</span></h2><p>本研究著重於分布式光纖感測技術的發展與現地工程應用，透過感測系統設計、現地儀器佈設及資料判釋，掌握基礎設施在實際工程環境中的行為，並探討如何因應施工條件、感測器安裝及長期監測等實務限制，提升感測技術的現地適用性。</p></div>
+  <div class="side"><img src="{{ '/assets/img/ground-anchor.jpg' | relative_url }}" width="1400" height="934" alt="地錨鋼絞線旁的光纖量測設備"><div><h3>地錨光纖監測</h3><p>透過埋設於地錨內部的光纖量測沿線應變分布，探討鋼絞線、灌漿體與周遭地盤之間的荷重傳遞機制。研究團隊於洛杉磯附近兩處公路工程進行光纖地錨的現地安裝與載重試驗，共計 16 支地錨。</p></div><p class="refs"><a href="https://smartinfrastructure.berkeley.edu/gyubeom-shin-shih-hung-chiu-and-maksymilian-jasiak-deploy-fiber-optic-ground-anchors-on-caltrans-projects-near-los-angeles/">Caltrans 工程</a></p>{% include papers.html dois="10.1061/9780784485965.019" %}</div>
+  <div class="side"><img src="{{ '/assets/img/trench.jpg' | relative_url }}" width="1400" height="934" alt="管溝內沿自來水管線佈設的光纖"><div><h3>自來水管線監測</h3><p>於柏克萊 Hayward 斷層帶新設耐震自來水管線的施工過程中，將光纖分別固定於管線表面及佈設於管溝內，以評估不同光纖配置方式在現地環境中的感測成效。</p></div><p class="refs"><a href="https://smartinfrastructure.berkeley.edu/dfos-water-pipeline-installation-in-hayward-fault-zone/">現地佈設介紹</a></p></div>
   <div>
     <h3>分布式形狀感測與斷層位移監測</h3>
     <p>本研究探討利用佈設光纖的地下管線作為地盤變形感測系統的可行性。透過量測跨越 Hayward 斷層的自來水管線沿線應變，結合 Cosserat 桿件理論（Cosserat Rod Theory），重建管線變形後的空間形狀，並藉由長期監測掌握非震性斷層潛移所造成的累積變形。</p>
     {% include papers.html dois="10.1029/2026gl123978 10.1061/9780784485569.060 10.1016/j.ymssp.2025.113457" %}
   </div>
-  <figure><img src="{{ '/assets/img/fault-strain-map.jpg' | relative_url }}" alt="跨越 Hayward 斷層的管線空照圖與應變分布，最大拉應變集中於斷層交會處" loading="lazy"><figcaption>2022 年 11 月至 2025 年 12 月的應變變化，已修正溫度影響。<br>紅色為拉應變，斷層處最大。</figcaption></figure>
+  <figure><img src="{{ '/assets/img/fault-strain-map.jpg' | relative_url }}" width="930" height="368" alt="跨越 Hayward 斷層的管線空照圖與應變分布，最大拉應變集中於斷層交會處"><figcaption>2022 年 11 月至 2025 年 12 月的應變變化，已修正溫度影響。<br>紅色為拉應變，斷層處最大。</figcaption></figure>
 </section>
-<section class="theme" id="leaks">
+<section class="theme">
   <div>
-    <div class="theme-title"><h2>管線漏水偵測 <span lang="en">Pipeline leakage detection</span></h2></div>
+    <div class="theme-title"><h2 id="leaks">管線漏水偵測 <span lang="en">Pipeline leakage detection</span></h2></div>
     <p>本研究探討分布式聲波感測（Distributed Acoustic Sensing, DAS）於地下管線漏水偵測與定位之應用。透過控制試驗與訊號分析，掌握漏水引致的振動特徵及其傳遞行為，評估不同光纖佈設方式對監測成效的影響，並探索利用既有光纖網路進行大範圍、連續性管線漏水監測的可行性。</p>
     <p class="refs"><a href="https://smartinfrastructure.berkeley.edu/maksymilian-jasiak-presents-at-shmii-13-at-tu-graz/">SHMII-13 國際研討會發表</a></p>
   </div>
-  <figure><img src="{{ '/assets/img/leak-test-cables.jpg' | relative_url }}" alt="漏水試驗中五條光纖所量測的振動訊號時空分布" loading="lazy"><figcaption>漏水試驗中，管線周圍五條光纖的訊號。<br>中央為漏水處與光纖位置（藍點），虛線為沿管線傳遞的漏水訊號。</figcaption></figure>
+  <figure><img src="{{ '/assets/img/leak-test-cables.jpg' | relative_url }}" width="2348" height="1338" alt="漏水試驗中五條光纖所量測的振動訊號時空分布"><figcaption>漏水試驗中，管線周圍五條光纖的訊號。<br>中央為漏水處與光纖位置（藍點），虛線為沿管線傳遞的漏水訊號。</figcaption></figure>
 </section>
-<section class="theme" id="traffic">
+<section class="theme">
   <div>
-    <div class="theme-title"><h2>都市感測與智慧城市 <span lang="en">Urban sensing and smart cities</span></h2></div>
+    <div class="theme-title"><h2 id="traffic">都市感測與智慧城市 <span lang="en">Urban sensing and smart cities</span></h2></div>
     <p>本研究探索利用既有光纖網路作為都市分布式感測系統的潛力，結合分布式聲波感測（DAS）、訊號處理與機器學習，發展交通監測、車輛追蹤、車輛動態秤重及用路人辨識等技術，拓展光纖網路於智慧城市及多功能都市感測的應用。</p>
     {% include papers.html dois="10.1016/j.prostr.2026.08.022" %}
   </div>
   {% include video.html file="road-replay.mp4" label="以 DAS 訊號重建的交通動態與攝影畫面之比較" caption="左：由 DAS 訊號重建的車流；右：攝影畫面；下：DAS 訊號與追蹤軌跡。" %}
+  <div><h3>公部門的科技採用</h3><p>本研究以數位化的會議紀錄與影片作為文字資料，並與問卷調查比較，探討加州大眾運輸機構採用新科技的決策。</p></div>
+  <div>{% include papers.html dois="10.1177/23998083241311039" %}</div>
 </section>
-<section class="theme" id="assets">
-  <div class="wide theme-title"><h2>資料科學與基礎設施資產管理 <span lang="en">Data-driven infrastructure asset management</span></h2></div>
+<section class="theme">
+  <div class="wide theme-title"><h2 id="assets">資料科學與基礎設施資產管理 <span lang="en">Data-driven infrastructure asset management</span></h2></div>
   <div>
     <p>本研究以土木工程專業知識為基礎，結合統計分析、機器學習與管網系統模擬，探討基礎設施劣化、失效預測、風險評估及維護優先順序等課題，建立支援工程決策的方法，以提升老化基礎設施的可靠度與韌性。</p>
     <h3>管線失效預測</h3>
     <p>整合歷史破管紀錄、管線特性及周遭環境因子，建立個別管段的失效可能性（Likelihood of Failure, LoF）預測模型，並透過空間分析辨識高風險管段的群聚分布，以支援工程層級的管線修復與汰換規劃。</p>
     {% include papers.html dois="10.1061/9780784485583.041" %}
   </div>
-  <figure><img src="{{ '/assets/img/risk-map-wide.svg' | relative_url }}" alt="以紅、橘、黃色標示高風險管段的模擬管網示意圖" loading="lazy"><ul class="key"><li><i style="background:#c01f2e"></i>前 1%</li><li><i style="background:#f26a21"></i>前 1–3%</li><li><i style="background:#fbb034"></i>前 3–5%</li><li><i style="background:#b4c0c6"></i>所有管線</li></ul><figcaption>風險最高的管線，依占管網總長的比例分級。圖為虛構管網，非實際資料。</figcaption></figure>
+  <figure><img src="{{ '/assets/img/risk-map-wide.svg' | relative_url }}" width="1180" height="560" alt="以紅、橘、黃色標示高風險管段的模擬管網示意圖"><ul class="key"><li><i style="background:#c01f2e"></i>前 1%</li><li><i style="background:#f26a21"></i>前 1–3%</li><li><i style="background:#fbb034"></i>前 3–5%</li><li><i style="background:#b4c0c6"></i>所有管線</li></ul><figcaption>風險最高的管線，依占管網總長的比例分級。圖為虛構管網，非實際資料。</figcaption></figure>
   <div>
     <h3>風險導向之隔離閥維護</h3>
     <p>隔離閥的正常運作是限制管線破損時停水範圍的重要因素。本研究結合管網分析與水力模擬，評估閥門無法正常關閉所造成的供水影響，建立以風險為基礎的維護優先順序，並於不同失效情境（包含地震可能造成的大範圍失效）下，評估重點維護對降低供水中斷風險的成效。</p>
