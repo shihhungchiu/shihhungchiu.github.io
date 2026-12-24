@@ -113,6 +113,7 @@ footer{background:var(--navy);color:#fff}
 footer .wrap{display:flex;flex-wrap:wrap;gap:20px 60px;justify-content:space-between;align-items:center;padding-block:32px}footer p{margin:0}
 footer small{font-size:14px;color:#bcd6e8}
 .icons{align-items:center;gap:6px 12px}.ico{display:grid;place-items:center;width:44px;height:44px}.ico svg{width:26px;height:26px;fill:currentColor}.ico:hover{color:#ff9d4d}
+.hero-links{align-items:center;gap:0 4px;flex-wrap:nowrap}.hero-links li:first-child{margin-right:10px}.hero-links .ico svg{width:23px;height:23px}
 
 @media(max-width:1200px){.hero .who::before{opacity:.55}}
 @media(max-width:860px){
