@@ -1,0 +1,8 @@
+{% assign j = site.data.publications | where: "type", "journal" %}{% assign c = site.data.publications | where: "type", "conference" %}{% assign r = site.data.publications | where: "type", "report" %}
+<h2 class="pubs-h">{% if page.lang == "zh-Hant" %}期刊論文{% else %}Journal articles{% endif %}</h2>
+<ul class="pubs">{% for p in j %}{% include publication.html p=p %}{% endfor %}</ul>
+<p class="note">{% if page.lang == "zh-Hant" %}* 為通訊作者。{% else %}* marks a corresponding author.{% endif %}</p>
+<h2 class="pubs-h">{% if page.lang == "zh-Hant" %}研討會論文{% else %}Conference papers{% endif %}</h2>
+<ul class="pubs">{% for p in c %}{% include publication.html p=p %}{% endfor %}</ul>
+{% if r.size > 0 %}<h2 class="pubs-h" id="reports">{% if page.lang == "zh-Hant" %}技術報告{% else %}Technical reports{% endif %}</h2>
+<ul class="pubs">{% for p in r %}{% include publication.html p=p %}{% endfor %}</ul>{% endif %}

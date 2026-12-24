@@ -1,0 +1,7 @@
+---
+layout: page
+title: 最新消息
+permalink: /zh/news/
+lang: "zh-Hant"
+---
+{% for item in site.data.news %}{% include news-item.html item=item images=true %}{% endfor %}

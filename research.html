@@ -1,0 +1,69 @@
+---
+layout: page
+title: Research
+permalink: /research/
+---
+<section class="theme" id="underground">
+  <div>
+    <div class="theme-title"><h2>Underground infrastructure mechanics and resilience</h2></div>
+    <p>We investigate the mechanical behavior and failure mechanisms of underground infrastructure subjected to ground deformation and geohazards. Our research combines full-scale testing, distributed fiber-optic sensing, and computational modeling to characterize soil–structure interaction, evaluate deformation capacity, and improve infrastructure resilience. Full-scale testing was conducted at the <a href="https://smartinfrastructure.berkeley.edu/">Center for Smart Infrastructure</a>, UC Berkeley.</p>
+  </div>
+  <div><p class="refs"><a href="{{ '/publications/' | relative_url }}#reports">Reports</a></p>{% include papers.html dois="10.1016/j.tust.2025.106378 10.1016/j.engstruct.2026.123952 10.1061/9780784485583.028 10.3208/jgssp.v10.OS-32-04" %}</div>
+  <div class="wide three">
+    <div><img src="{{ '/assets/img/test-rig.jpg' | relative_url }}" alt="A 24-inch pipe in the four-point bending frame at the Berkeley Center for Smart Infrastructure." loading="lazy"><h3>Full-scale testing</h3></div>
+    <div><img src="{{ '/assets/img/pipe-fiber.jpg' | relative_url }}" alt="A 36-inch joint before testing, with fiber-optic cables along and around the pipe." loading="lazy"><h3>Fiber-optic strain sensing</h3></div>
+    <div><video controls muted loop playsinline preload="none" aria-label="Finite-element simulation of a pipe joint bending until it fails" src="{{ '/assets/video/joint-simulation.mp4' | relative_url }}" poster="{{ '/assets/video/joint-simulation.jpg' | relative_url }}"></video><h3>Finite-element modeling</h3></div>
+  </div>
+  <div>
+    <h3>Pipeline–fault interaction: split-basin testing</h3>
+    <p>While individual joint tests characterize component-level behavior, split-basin experiments investigate the response of an entire buried pipeline system to fault displacement. A pressurized, jointed pipeline is embedded in two large soil boxes that move relative to each other to simulate a strike-slip fault. Distributed fiber-optic sensing and joint instrumentation capture pipeline deformation, the distribution of displacement among joints, and soil–pipeline interaction.</p>
+    <p class="refs"><a href="https://smartinfrastructure.berkeley.edu/earthquake-resistant-ductile-iron-pipe-system-tested-for-fault-rupture-interaction/">Photos from the test</a></p>{% include papers.html dois="10.1061/9780784485996.055" %}
+  </div>
+  <figure><img src="{{ '/assets/img/split-basin-model.png' | relative_url }}" alt="3D model of the split-basin test rig: a black pipeline runs through a fixed box and a moving box pushed by four actuators" loading="lazy"><figcaption>Split-basin test setup. Four actuators (green) push the moving box (blue) past the fixed box (orange), bending the pipeline (black). ERDIP: earthquake-resistant ductile iron pipe.</figcaption></figure>
+</section>
+<section class="theme" id="sensing">
+  <div class="wide theme-title"><h2>Distributed fiber-optic sensing and field monitoring</h2><p>We develop and deploy distributed fiber-optic sensing technologies to characterize infrastructure behavior under field conditions. Our research encompasses sensing system design, field instrumentation, and data interpretation, with particular attention to the practical constraints of construction, sensor installation, and long-term monitoring.</p></div>
+  <div class="side"><img src="{{ '/assets/img/ground-anchor.jpg' | relative_url }}" alt="Fiber-optic reading equipment on a cart beside the steel strands of ground anchors" loading="lazy"><div><h3>Ground anchors</h3><p>Embedded fiber-optic sensors provide distributed strain measurements to investigate load transfer among the steel tendons, grout, and surrounding ground. Field installation and load testing were conducted on 16 instrumented anchors across two highway projects near Los Angeles.</p></div><p class="refs"><a href="https://smartinfrastructure.berkeley.edu/gyubeom-shin-shih-hung-chiu-and-maksymilian-jasiak-deploy-fiber-optic-ground-anchors-on-caltrans-projects-near-los-angeles/">Caltrans projects</a></p>{% include papers.html dois="10.1061/9780784485965.019" %}</div>
+  <div class="side"><img src="{{ '/assets/img/trench.jpg' | relative_url }}" alt="Water main in an open trench with fiber-optic cables along it" loading="lazy"><div><h3>Water pipeline monitoring</h3><p>An earthquake-resistant water main in the Hayward Fault Zone in Berkeley was instrumented with fiber-optic cables attached to the pipeline and deployed within the trench to evaluate different sensing configurations under field conditions.</p></div><p class="refs"><a href="https://smartinfrastructure.berkeley.edu/dfos-water-pipeline-installation-in-hayward-fault-zone/">About the installation</a></p></div>
+  <div>
+    <h3>Distributed shape sensing and fault movement monitoring</h3>
+    <p>We investigate the potential of instrumented underground pipelines to serve as distributed sensors of ground deformation. Strain measurements along a water main crossing the Hayward Fault are combined with Cosserat rod-based modeling to reconstruct its deformed geometry and track the progressive deformation caused by aseismic fault creep.</p>
+    {% include papers.html dois="10.1029/2026gl123978 10.1061/9780784485569.060 10.1016/j.ymssp.2025.113457" %}
+  </div>
+  <figure><img src="{{ '/assets/img/fault-strain-map.jpg' | relative_url }}" alt="Aerial view of a pipeline crossing the Hayward Fault, colored by strain, with the strongest tension at the fault" loading="lazy"><figcaption>Strain change from November 2022 to December 2025, corrected for temperature. Red is tension, highest at the fault.</figcaption></figure>
+</section>
+<section class="theme" id="leaks">
+  <div>
+    <div class="theme-title"><h2>Pipeline leakage detection</h2></div>
+    <p>We investigate distributed acoustic sensing (DAS) for leakage detection and localization in underground pipelines. Through controlled experiments and signal analysis, we characterize leakage-induced vibrations, examine the influence of fiber-optic cable configurations, and explore the use of existing fiber-optic networks for continuous, large-scale pipeline monitoring.</p>
+    <p class="refs"><a href="https://smartinfrastructure.berkeley.edu/maksymilian-jasiak-presents-at-shmii-13-at-tu-graz/">Presented at SHMII-13</a></p>
+  </div>
+  <figure><img src="{{ '/assets/img/leak-test-cables.jpg' | relative_url }}" alt="Five plots of vibration power along a pipe over time, one for each cable around it, with the leak signal marked" loading="lazy"><figcaption>Signals from five cables around a pipe during a leak test. Center: the leak and the cable positions (blue dots). Dashed lines: the leak signal moving along the pipe.</figcaption></figure>
+</section>
+<section class="theme" id="traffic">
+  <div>
+    <div class="theme-title"><h2>Urban sensing and smart cities</h2></div>
+    <p>We explore the use of existing fiber-optic networks as distributed sensing systems for urban environments. By combining distributed acoustic sensing (DAS), signal processing, and machine learning, we investigate traffic monitoring, vehicle tracking, weigh-in-motion, and road user classification, with the aim of enabling multifunctional urban sensing.</p>
+    {% include papers.html dois="10.1016/j.prostr.2026.08.022" %}
+  </div>
+  {% include video.html file="road-replay.mp4" label="Comparison of DAS-based traffic reconstruction and camera observations" caption="Left: traffic reconstructed from DAS. Right: camera view. Bottom: DAS signal with tracks." %}
+</section>
+<section class="theme" id="assets">
+  <div class="wide theme-title"><h2>Data-driven infrastructure asset management</h2></div>
+  <div>
+    <p>We integrate civil engineering knowledge with statistical analysis, machine learning, and network modeling to support infrastructure asset management. Our research addresses deterioration, failure prediction, risk assessment, and maintenance prioritization to inform engineering decisions and improve the reliability and resilience of aging infrastructure systems.</p>
+    <h3>Pipeline failure prediction</h3>
+    <p>Historical failure records, pipe characteristics, and environmental factors are integrated to estimate pipe-specific likelihood of failure (LoF). Spatial analysis of predicted failure risks supports the identification of high-risk pipe clusters and project-level rehabilitation and replacement planning.</p>
+    {% include papers.html dois="10.1061/9780784485583.041" %}
+  </div>
+  <figure><img src="{{ '/assets/img/risk-map-wide.svg' | relative_url }}" alt="Illustrative pipeline network highlighting high-risk pipe segments in red, orange, and yellow" loading="lazy"><ul class="key"><li><i style="background:#c01f2e"></i>Top 1%</li><li><i style="background:#f26a21"></i>Top 1–3%</li><li><i style="background:#fbb034"></i>Top 3–5%</li><li><i style="background:#b4c0c6"></i>All pipes</li></ul><figcaption>Highest-risk pipes, by share of network length. Made-up network, not real utility data.</figcaption></figure>
+  <div>
+    <h3>Risk-based isolation valve maintenance</h3>
+    <p>The operability of isolation valves is critical to limiting service disruptions during pipeline failures. We combine network analysis and hydraulic simulation to assess the consequences of valve inoperability, prioritize maintenance based on risk, and evaluate its effectiveness under different failure scenarios, including widespread disruptions associated with earthquakes.</p>
+    {% include papers.html dois="10.1061/jwrmd5.wreng-7240" %}
+  </div>
+  <div class="valves">
+    <figure>{% include fig-valves.html label="Valves work: only the broken pipe is shut off." %}<figcaption>Valves work: only the broken pipe is shut off.</figcaption></figure>
+    <figure>{% include fig-valves.html stuck=true label="One valve is stuck: nearby pipes are shut off too." %}<figcaption>One valve is stuck: nearby pipes are shut off too.</figcaption></figure>
+  </div>
+</section>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% if page.lang == "zh-Hant" %}{% assign zh = true %}{% assign base = "/zh" %}{% assign en_url = page.url | remove_first: "/zh" %}{% else %}{% assign zh = false %}{% assign base = "" %}{% assign en_url = page.url %}{% endif %}
+{% assign zh_url = en_url | prepend: "/zh" %}{% assign home = base | append: "/" %}
+{% assign brand = site.title %}{% if site.lab_name != "" %}{% assign brand = site.lab_name %}{% endif %}
+{% if zh %}{% if site.lab_name_zh != "" %}{% assign brand = site.lab_name_zh %}{% elsif site.lab_name == "" %}{% assign brand = site.title_zh %}{% endif %}{% endif %}
+<title>{% if en_url == "/" %}{{ brand }}{% else %}{{ page.title }} | {{ brand }}{% endif %}</title>
+{% seo title=false %}
+<link rel="alternate" hreflang="en" href="{{ en_url | absolute_url }}">
+<link rel="alternate" hreflang="zh-Hant" href="{{ zh_url | absolute_url }}">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Noto+Sans+TC:wght@400;600&display=swap">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+<a class="skip" href="#main">{% if zh %}跳到主要內容{% else %}Skip to content{% endif %}</a>
+<header class="top">
+  <a class="brand" href="{{ home | relative_url }}">{{ brand }}</a>
+  <button class="menu" aria-expanded="false" aria-controls="nav">{% if zh %}選單{% else %}Menu{% endif %}</button>
+  <nav id="nav" aria-label="Main">
+    {% for n in site.data.navigation %}<a href="{{ n.url | prepend: base | relative_url }}"{% if n.url == en_url %} aria-current="page"{% elsif n.url == page.parent %} aria-current="true"{% endif %}>{% if zh %}{{ n.title_zh }}{% else %}{{ n.title }}{% endif %}</a>
+    {% endfor %}{% if zh %}<a class="lang" href="{{ en_url | relative_url }}" lang="en" hreflang="en">English</a>{% else %}<a class="lang" href="{{ zh_url | relative_url }}" lang="zh-Hant" hreflang="zh-Hant">中文</a>{% endif %}
+  </nav>
+</header>
+<main id="main">{{ content }}</main>
+<footer>
+  <div class="wrap">
+    <p><strong>{{ brand }}</strong><br>{% if zh %}國立臺灣大學土木工程學系{% else %}Department of Civil Engineering, National Taiwan University{% endif %}<br><small>© {{ site.time | date: "%Y" | at_least: 2027 }} Shih-Hung Chiu</small></p>
+    {% include footer-links.html %}
+  </div>
+</footer>
+<script>
+const b=document.querySelector('.menu'),n=document.getElementById('nav');
+b.onclick=()=>b.setAttribute('aria-expanded',n.classList.toggle('open'));
+</script>
+</body>
+</html>

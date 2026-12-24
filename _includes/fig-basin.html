@@ -1,0 +1,12 @@
+{% if page.lang == "zh-Hant" %}{% assign a = "固定箱體" %}{% assign b = "移動箱體" %}{% assign d = "斷層試驗俯視圖：移動箱體沿斷層滑動，埋設的分節管線被拉長並彎曲" %}{% else %}{% assign a = "Fixed box" %}{% assign b = "Moving box" %}{% assign d = "Plan view of the fault test: one soil box slides along the fault, stretching and bending the jointed pipe buried across it" %}{% endif %}
+<svg viewBox="0 0 640 310" role="img" aria-label="{{ d }}">
+<g transform="translate(0 310) scale(1 -1)">
+<path d="M280 40H596V230H360" fill="none" stroke="#a9b8c1" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M20 40H280L364 230H20Z" fill="#e3d3b4"/><path d="M304 95H620V285H388Z" fill="#d3bd92"/>
+<path d="M271 20L397 305" stroke="#b3261e" stroke-width="3" stroke-dasharray="10 7"/>
+<g fill="none" stroke-linecap="round"><path d="M22 135H128M138 135L246 138M258 143L402 184M414 189L508 190M518 190H618" stroke="#002b49" stroke-width="17"/><path d="M22 135H130L252 139L408 188L512 190H618" stroke="#f47b20" stroke-width="3"/></g>
+<g fill="#fff" stroke="#002b49" stroke-width="4"><circle cx="133" cy="135" r="10"/><circle cx="252" cy="140" r="10"/><circle cx="408" cy="187" r="10"/><circle cx="513" cy="190" r="10"/></g>
+<path d="M556 112L574 153M578 137L576 158L558 145" fill="none" stroke="#b3261e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="Barlow,'Noto Sans TC',sans-serif" font-weight="600" font-size="25" fill="#17242e"><text x="36" y="250">{{ a }}</text><text x="428" y="66">{{ b }}</text></g>
+</svg>

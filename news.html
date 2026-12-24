@@ -1,0 +1,6 @@
+---
+layout: page
+title: News
+permalink: /news/
+---
+{% for item in site.data.news %}{% include news-item.html item=item images=true %}{% endfor %}

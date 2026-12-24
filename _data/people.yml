@@ -1,0 +1,50 @@
+# Everyone on the People page. A group appears once it has a member.
+# To add someone: put their photo in assets/img/people/, then copy the example
+# at the bottom under the right group. Keep the indentation (spaces, not tabs).
+
+- group: Principal investigator
+  group_zh: 主持人
+  members:
+    - name: Shih-Hung Chiu
+      name_zh: 邱仕鴻
+      role: Incoming Assistant Professor, Department of Civil Engineering, National Taiwan University
+      role_zh: 國立臺灣大學土木工程學系助理教授（2027 年 2 月起）
+      photo: shih-hung-chiu.jpg
+      email: shihhungchiu@ntu.edu.tw
+      office: TBA
+      office_zh: 待定
+      cv: /cv/
+
+- group: Postdoctoral researchers
+  group_zh: 博士後研究員
+  members: []
+
+- group: Ph.D. students
+  group_zh: 博士生
+  members: []
+
+- group: Master's students
+  group_zh: 碩士生
+  members: []
+
+- group: Undergraduate researchers
+  group_zh: 大學部專題生
+  members: []
+
+- group: Alumni
+  group_zh: 畢業成員
+  members: []
+
+# Example (replace "members: []" with this, without the # signs):
+#
+#   members:
+#     - name: Full Name
+#       name_zh: 姓名
+#       role: Ph.D. student, since Sep 2027
+#       role_zh: 博士生            # optional, English is shown without it
+#       photo: full-name.jpg          # optional, initials are shown without it
+#       email: name@ntu.edu.tw        # optional
+#       office: Room number            # optional
+#       website: https://example.com  # optional
+#       bio: One or two sentences on their topic.
+#       bio_zh: 一兩句研究主題      # optional

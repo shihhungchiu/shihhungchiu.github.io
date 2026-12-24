@@ -1,0 +1,5 @@
+<li>
+  <span class="t">{% if include.p.doi %}<a href="https://doi.org/{{ include.p.doi }}">{{ include.p.title }}</a>{% elsif include.p.url %}<a href="{{ include.p.url }}">{{ include.p.title }}</a> (PDF){% else %}{{ include.p.title }}{% endif %}</span>
+  <span class="a">{{ include.p.authors | replace: "Chiu, S. H.", "<strong>Chiu, S. H.</strong>" }}</span>
+  <span class="v"><em>{{ include.p.venue }}</em>, {{ include.p.year }}</span>
+</li>

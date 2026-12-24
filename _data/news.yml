@@ -1,0 +1,178 @@
+# Newest first. Each item needs date, type, title and text.
+# type: journal, conference, talk, workshop, award, project, feature or event
+#       (the labels are in news_types.yml)
+# venue: the journal, conference or organization, shown beside the label
+# title: what the work is about, without the journal or conference name
+# Optional: venue, link, image (a file name inside assets/img/) and the Chinese
+# lines (title_zh, text_zh, venue_zh). English is shown when Chinese is missing.
+- date: Nov 2026
+  type: journal
+  venue: Geophysical Research Letters
+  title: Water pipelines as fault movement sensors
+  text: Our paper shows how critical water pipelines can be turned into sensors of seismic fault movement.
+  title_zh: 以自來水管線感測斷層活動
+  text_zh: 說明如何將重要的自來水管線轉化為斷層活動的感測器。
+  link: https://doi.org/10.1029/2026gl123978
+- date: Oct 2026
+  type: journal
+  venue: Engineering Structures
+  title: How bent pipe joints respond to being pulled apart
+  text: The paper examines a ground deformation-resistant ductile iron pipeline joint that is first bent, then pulled along its axis.
+  title_zh: 管線接頭先彎後拉的力學行為
+  text_zh: 探討耐地盤變形的延性鑄鐵管線接頭，在先受彎、再受軸向拉拔時的力學行為。
+  link: https://doi.org/10.1016/j.engstruct.2026.123952
+- date: Sep 2026
+  type: conference
+  venue: Procedia Structural Integrity
+  title: Weighing moving vehicles with fiber optics
+  text: The paper uses distributed acoustic sensing along roadways to estimate the weight of vehicles as they drive past.
+  title_zh: 以光纖量測行進中車輛的重量
+  text_zh: 利用道路沿線的分布式聲波感測，估算行進中車輛的重量。
+  link: https://doi.org/10.1016/j.prostr.2026.08.022
+- date: Jul 2026
+  type: award
+  venue: Journal of Water Resources Planning and Management
+  title: Editor's Choice selection
+  text: The ASCE journal made our work an Editor's Choice selection.
+  title_zh: 獲選為 Editor’s Choice
+  text_zh: 研究成果獲美國土木工程師學會（ASCE）期刊選為 Editor’s Choice。
+- date: Jul 2026
+  type: journal
+  venue: Journal of Water Resources Planning and Management
+  title: Which isolation valves to maintain first
+  text: The paper sets out how to assign maintenance priority to isolation valves in water distribution systems.
+  title_zh: 配水系統隔離閥的維護優先順序
+  text_zh: 探討如何排定配水系統隔離閥的維護優先順序。
+  link: https://doi.org/10.1061/jwrmd5.wreng-7240
+- date: Dec 2025
+  type: journal
+  venue: Mechanical Systems and Signal Processing
+  title: Shape sensing with distributed fiber optics
+  text: The paper presents a Cosserat rod-based model and stochastic analysis for shape sensing.
+  title_zh: 分布式光纖形狀感測
+  text_zh: 以 Cosserat rod 理論建立形狀感測模型，並進行隨機分析。
+  link: https://doi.org/10.1016/j.ymssp.2025.113457
+- date: Nov 2025
+  type: talk
+  venue: 13th Water System Seismic Conference
+  title: Monitoring pipelines that cross active faults
+  text: Maksymilian Jasiak and Shih-Hung Chiu presented joint work with East Bay Municipal Utility District on fiber-optic strain and temperature sensing of pipelines that cross active faults.
+  title_zh: 跨斷層管線監測
+  text_zh: 邱仕鴻與 Maksymilian Jasiak 共同報告和 East Bay Municipal Utility District 合作的研究，以分布式光纖量測跨斷層管線的應變與溫度。
+  link: https://smartinfrastructure.berkeley.edu/maksymilian-jasiak-and-shih-hung-chiu-present-at-13th-wssc-at-ntu-in-taipei-taiwan/
+- date: Oct 2025
+  type: project
+  venue: Caltrans, Los Angeles area
+  title: Fiber-optic ground anchors deployed on two highway projects
+  text: Gyubeom Shin, Shih-Hung Chiu and Maksymilian Jasiak helped install and load test 16 ground anchors near Los Angeles. It was the first use of SmART Strand, a steel strand with built-in optical fiber, for geotechnical ground anchors in North America.
+  title_zh: 光纖地錨應用於兩處公路工程
+  text_zh: 邱仕鴻與 Gyubeom Shin、Maksymilian Jasiak 於洛杉磯附近參與 16 支地錨的安裝與載重試驗，這是內含光纖的 SmART Strand 鋼絞線首次應用於北美的大地工程地錨。
+  link: https://smartinfrastructure.berkeley.edu/gyubeom-shin-shih-hung-chiu-and-maksymilian-jasiak-deploy-fiber-optic-ground-anchors-on-caltrans-projects-near-los-angeles/
+- date: Sep 2025
+  type: talk
+  venue: SHMII-13, Graz, Austria
+  title: Detecting pipeline anomalies with acoustic sensing
+  text: Maksymilian Jasiak presented joint research with Shih-Hung Chiu and Jaewon Saw on using distributed acoustic sensing to detect flow changes, pressure transients and leaks in water pipelines.
+  title_zh: 以聲波感測偵測管線異常
+  text_zh: 由 Maksymilian Jasiak 報告與邱仕鴻、Jaewon Saw 的合作研究，以分布式聲波感測偵測自來水管線的流量變化、壓力暫態與漏水。
+  link: https://smartinfrastructure.berkeley.edu/maksymilian-jasiak-presents-at-shmii-13-at-tu-graz/
+- date: Aug 2025
+  type: talk
+  venue: IMAGE '25, Houston
+  title: Acoustic sensing for roadways and pipelines
+  text: Jaewon Saw gave an invited talk on joint research with Maksymilian Jasiak, Shih-Hung Chiu and Kenichi Soga, which uses distributed acoustic sensing to monitor roadways and pipelines.
+  title_zh: 以聲波感測監測道路與管線
+  text_zh: 由 Jaewon Saw 受邀演講，介紹與 Maksymilian Jasiak、邱仕鴻及 Kenichi Soga 以分布式聲波感測監測道路與管線的合作研究。
+  link: https://smartinfrastructure.berkeley.edu/jaewon-saw-presents-invited-talk-at-image25/
+- date: May 2025
+  type: award
+  venue: American Water Works Association
+  title: AWWA Golden State Water Company Scholarship
+  text: Awarded to Shih-Hung Chiu by the American Water Works Association.
+  title_zh: AWWA Golden State Water Company 獎學金
+  text_zh: 由美國自來水協會（AWWA）頒發給邱仕鴻。
+- date: May 2025
+  type: feature
+  venue: Berkeley Center for Smart Infrastructure
+  title: Our study of how transit agencies adopt technology
+  text: The study tests whether digitized meeting minutes and videos can show how California transit agencies decide to adopt new technology.
+  title_zh: 大眾運輸機構如何採用新科技
+  text_zh: 研究探討如何運用數位化的會議紀錄與影片，了解加州大眾運輸機構採用新科技的決策過程。
+  link: https://smartinfrastructure.berkeley.edu/uc-berkeley-researchers-consult-firmographs-data-to-understand-transit-innovation/
+- date: Apr 2025
+  type: journal
+  venue: Tunnelling and Underground Space Technology
+  title: How locking segments shape earthquake-resistant pipe joints
+  text: The paper examines how locking segments affect the behavior of ductile iron water pipeline joints under tension and bending.
+  title_zh: 鎖定環塊對耐震管線接頭行為的影響
+  text_zh: 探討延性鑄鐵自來水管線接頭受拉與受彎時，鎖定環塊所扮演的角色。
+  link: https://doi.org/10.1016/j.tust.2025.106378
+- date: Feb 2025
+  type: award
+  venue: Silicon Valley Engineering Council
+  title: Silicon Valley Engineering Council Education Award
+  text: Awarded to Shih-Hung Chiu by the Silicon Valley Engineering Council.
+  title_zh: Silicon Valley Engineering Council 教育獎
+  text_zh: 由 Silicon Valley Engineering Council 頒發給邱仕鴻。
+- date: Feb 2025
+  type: conference
+  venue: Geotechnical Frontiers 2025
+  title: Design of a fault rupture test for pipelines
+  text: The paper sets out the fiber-optic monitoring system for a full-scale split-basin test at the Berkeley Center for Smart Infrastructure.
+  title_zh: 管線斷層錯動試驗設計
+  text_zh: 論文介紹 Berkeley Center for Smart Infrastructure 大型斷層砂箱試驗的光纖監測系統。
+  link: https://doi.org/10.1061/9780784485996.055
+- date: Feb 2025
+  type: conference
+  venue: Geotechnical Frontiers 2025
+  title: A new fiber-optic ground anchor
+  text: The paper describes the development of a new ground anchor with fiber-optic sensing built in.
+  title_zh: 新型光纖地錨
+  text_zh: 論文介紹內嵌分布式光纖感測的新型地錨之開發。
+  link: https://doi.org/10.1061/9780784485965.019
+- date: Jan 2025
+  type: journal
+  venue: "Environment and Planning B: Urban Analytics and City Science"
+  title: Studying technology adoption with text as data
+  text: The paper compares surveys with public meeting minutes and videos as ways to study how California transit agencies adopt new technology.
+  title_zh: 以文字資料研究科技採用
+  text_zh: 比較問卷調查與公開會議紀錄、影片，用於研究加州大眾運輸機構如何採用新科技。
+  link: https://doi.org/10.1177/23998083241311039
+- date: Aug 2024
+  type: conference
+  venue: Pipelines 2024
+  title: Three papers on pipeline performance, failure and monitoring
+  text: The papers cover earthquake-resistant pipe joint performance, pipe failure prediction, and fiber-optic monitoring of HDPE pipelines at a fault crossing.
+  title_zh: 三篇管線性能、破壞與監測論文
+  text_zh: 主題包括耐震管線接頭性能、管線破壞機率模型，以及跨斷層 HDPE 管線的光纖監測。
+- date: Jun 2024
+  type: conference
+  venue: Japanese Geotechnical Society Special Publication
+  title: Large-diameter pipe joint testing
+  text: The paper uses distributed fiber-optic sensing to assess how a large-diameter ductile iron pipe joint responds to transverse loading.
+  title_zh: 大口徑管線接頭試驗
+  text_zh: 以分布式光纖感測評估大口徑延性鑄鐵管接頭承受橫向載重的反應。
+  link: https://doi.org/10.3208/jgssp.v10.OS-32-04
+- date: Jun 2024
+  type: event
+  venue: AWWA ACE24
+  title: Robot demonstration
+  text: Shih-Hung Chiu helped demonstrate Spot the robot with the Berkeley Center for Smart Infrastructure team at the American Water Works Association's annual conference.
+  title_zh: 機器人展示
+  text_zh: 邱仕鴻與 Berkeley Center for Smart Infrastructure 團隊在美國自來水協會年會中展示機器人 Spot。
+  link: https://smartinfrastructure.berkeley.edu/csi-team-at-awwa-ace24-conference/
+- date: Apr 2024
+  type: award
+  venue: Utility Engineering and Surveying Institute
+  title: Utility Engineering and Surveying Institute Student Scholarship
+  text: Awarded to Shih-Hung Chiu by the Utility Engineering and Surveying Institute.
+  title_zh: Utility Engineering and Surveying Institute 學生獎學金
+  text_zh: 由 Utility Engineering and Surveying Institute 頒發給邱仕鴻。
+- date: Jan 2024
+  type: workshop
+  venue: Berkeley Center for Smart Infrastructure
+  title: Smart-city technology adoption
+  text: Alison Post and Shih-Hung Chiu presented their work on smart-city technology adoption at a Berkeley Center for Smart Infrastructure workshop, held as three California State Assembly members visited the center.
+  title_zh: 智慧城市科技採用
+  text_zh: 三位加州州眾議員參訪 Berkeley Center for Smart Infrastructure 期間，邱仕鴻與 Alison Post 在中心的研討會上報告智慧城市科技採用研究。
+  link: https://smartinfrastructure.berkeley.edu/visit-by-state-assembly-members-buffy-wicks-pilar-schiavo-and-juan-alanis/

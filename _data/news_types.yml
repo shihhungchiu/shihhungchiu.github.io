@@ -1,0 +1,9 @@
+# Labels shown on news items. Use the short name on the left as "type" in news.yml.
+journal: {en: Journal paper, zh: 期刊論文}
+conference: {en: Conference paper, zh: 研討會論文}
+talk: {en: Conference talk, zh: 研討會報告}
+workshop: {en: Workshop talk, zh: 工作坊報告}
+award: {en: Award, zh: 獲獎}
+project: {en: Field project, zh: 現地計畫}
+feature: {en: Feature, zh: 專題報導}
+event: {en: Event, zh: 活動}

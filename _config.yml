@@ -1,0 +1,25 @@
+# ---- Site settings -------------------------------------------------------
+title: Shih-Hung Chiu
+title_zh: 邱仕鴻
+# When your lab has a name, write it here. It replaces your name in the
+# header, footer and browser tab on every page.
+lab_name: ""
+lab_name_zh: ""
+description: >-
+  Shih-Hung Chiu (邱仕鴻), Assistant Professor of Civil Engineering at
+  National Taiwan University. Fiber-optic sensing, large-scale experiments and
+  data science for resilient infrastructure.
+
+# ---- Contact links (leave "" to hide a link) -----------------------------
+email: shihhungchiu@ntu.edu.tw
+linkedin: https://www.linkedin.com/in/shih-hung-chiu/
+google_scholar: https://scholar.google.com/citations?user=KN1GO8AAAAAJ
+orcid: ""
+github: ""
+
+# ---- Leave these alone ---------------------------------------------------
+lang: en
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude: [README.md]

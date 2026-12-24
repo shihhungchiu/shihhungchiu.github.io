@@ -1,0 +1,21 @@
+{% if page.lang == "zh-Hant" %}{% assign zh = true %}{% else %}{% assign zh = false %}{% endif %}
+{% for g in site.data.people %}{% if g.members.size > 0 %}
+<section class="group{% if forloop.first %} solo{% endif %}">
+  <h2>{% if zh %}{{ g.group_zh | default: g.group }}{% else %}{{ g.group }}{% endif %}</h2>
+  <div class="people">{% for m in g.members %}
+    <article class="person">
+      {% if m.photo %}<img class="ph" src="{{ '/assets/img/people/' | append: m.photo | relative_url }}" alt="Portrait of {{ m.name }}" loading="lazy">{% else %}<div class="ph" aria-hidden="true">{% assign w = m.name | split: " " %}{% for x in w %}{{ x | slice: 0 }}{% endfor %}</div>{% endif %}
+      <div>
+        <h3>{% if zh and m.name_zh %}{{ m.name_zh }} <span lang="en">{{ m.name }}</span>{% else %}{{ m.name }}{% if m.name_zh %} <span lang="zh-Hant">{{ m.name_zh }}</span>{% endif %}{% endif %}</h3>
+        <p class="role2">{% if zh %}{{ m.role_zh | default: m.role }}{% else %}{{ m.role }}{% endif %}</p>
+        {% if m.bio %}<p class="bio">{% if zh %}{{ m.bio_zh | default: m.bio }}{% else %}{{ m.bio }}{% endif %}</p>{% endif %}
+        {% if m.email %}<p>{% if zh %}電子郵件：{% else %}Email: {% endif %}<a href="mailto:{{ m.email }}">{{ m.email }}</a></p>{% endif %}
+        {% if m.office %}<p>{% if zh %}辦公室：{{ m.office_zh | default: m.office }}{% else %}Office: {{ m.office }}{% endif %}</p>{% endif %}
+        {% if m.cv %}<p class="read"><a href="{% if zh %}{{ m.cv | prepend: "/zh" | relative_url }}{% else %}{{ m.cv | relative_url }}{% endif %}">{% if zh %}了解更多{% else %}Read More{% endif %}</a></p>{% endif %}
+        {% if m.website %}<p><a href="{{ m.website }}">{% if zh %}個人網站{% else %}Website{% endif %}</a></p>{% endif %}
+      </div>
+    </article>{% endfor %}
+  </div>
+</section>
+{% endif %}{% endfor %}
+<p>{% if zh %}研究室將於 2027 年 2 月在臺大成立，歡迎有興趣的同學來信：{% else %}The group starts at NTU in February 2027. Interested students are welcome to write to {% endif %}<a href="mailto:{{ site.email }}">{{ site.email }}</a></p>

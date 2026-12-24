@@ -1,0 +1,7 @@
+# The menu. Reorder, rename or remove lines here.
+# Every page has a Chinese version at the same address under /zh/.
+- { title: Home, title_zh: 首頁, url: / }
+- { title: Research, title_zh: 研究, url: /research/ }
+- { title: Publications, title_zh: 著作, url: /publications/ }
+- { title: People, title_zh: 成員, url: /people/ }
+- { title: News, title_zh: 最新消息, url: /news/ }

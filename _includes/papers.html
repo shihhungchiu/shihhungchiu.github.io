@@ -1,0 +1,3 @@
+{% comment %} Lists paper titles from _data/publications.yml. Use: include papers.html dois="doi1 doi2" {% endcomment %}
+{% assign types = "journal,conference" | split: "," %}
+<div class="papers">{% for t in types %}{% assign n = 0 %}{% for p in site.data.publications %}{% if p.type == t and p.doi and include.dois contains p.doi %}{% if n == 0 %}<p>{% if t == "journal" %}{% if page.lang == "zh-Hant" %}期刊論文：{% else %}Journal papers:{% endif %}{% else %}{% if page.lang == "zh-Hant" %}研討會論文：{% else %}Conference papers:{% endif %}{% endif %}</p><ul>{% endif %}{% assign n = n | plus: 1 %}<li><a href="https://doi.org/{{ p.doi }}">{{ p.title }}</a> ({{ p.year }})</li>{% endif %}{% endfor %}{% if n > 0 %}</ul>{% endif %}{% endfor %}</div>

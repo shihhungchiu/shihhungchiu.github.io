@@ -1,0 +1,149 @@
+# Copy a block to add a paper. type is "journal", "conference" or "report". Newest first.
+# Give "doi", or "url" for a direct link such as a PDF.
+# "Chiu, S. H." is set in bold automatically. * marks a corresponding author.
+- type: journal
+  year: 2027
+  authors: Zhang, Q., Chiu, S. H., Xu, T., Soga, K., Takhirov, S., Mason, J., Katzev, D., & Li, Z.*
+  title: Mechanical behaviour of a ground deformation-resistant ductile iron pipeline joint under sequential pre-bending and axial pull-out
+  venue: Engineering Structures
+  doi: 10.1016/j.engstruct.2026.123952
+- type: journal
+  year: 2026
+  authors: Jasiak, M., Yang, Y.*, Wang, C. C., Chiu, S. H., Luo, L., Hubbard, P., Xu, Y., Zhang, Y., Burgmann, R., & Soga, K.
+  title: Transforming critical water pipelines into seismic fault movement sensors
+  venue: Geophysical Research Letters
+  doi: 10.1029/2026gl123978
+- type: journal
+  year: 2026
+  authors: Wu, R., Chiu, S. H.*, & Soga, K.
+  title: Maintenance priority assignment for isolation valves in water distribution systems
+  venue: Journal of Water Resources Planning and Management
+  doi: 10.1061/jwrmd5.wreng-7240
+- type: journal
+  year: 2025
+  authors: Chiu, S. H., Han, T., Post, A. E.*, Ratan, I., & Soga, K.
+  title: "Studying tech adoption with “text-as-data”: Opportunities, pitfalls, and complementarities in the case of transportation"
+  venue: "Environment and Planning B: Urban Analytics and City Science"
+  doi: 10.1177/23998083241311039
+- type: journal
+  year: 2025
+  authors: Zhang, Q., Chiu, S. H., Takhirov, S., Mason, J., Katzev, D., Soga, K., & Li, Z.*
+  title: The role of locking segments on an earthquake-resistant segmented ductile iron water pipeline joint behavior under tension and bending
+  venue: Tunnelling and Underground Space Technology
+  doi: 10.1016/j.tust.2025.106378
+- type: journal
+  year: 2025
+  authors: Yang, Y.*, Luo, L., Jasiak, M., Wang, C. C., Chiu, S. H., & Soga, K.
+  title: Cosserat rod-based modeling and stochastic analysis for distributed fiber optics shape-sensing
+  venue: Mechanical Systems and Signal Processing
+  doi: 10.1016/j.ymssp.2025.113457
+
+- type: conference
+  year: 2026
+  authors: Jasiak, M., Wu, Y., Saw, J., Yamaguchi, M., Dong, C., Chiu, S. H., ... & Soga, K.
+  title: Vehicle weigh-in-motion (WIM) along roadways with distributed acoustic sensing (DAS)
+  venue: Procedia Structural Integrity
+  doi: 10.1016/j.prostr.2026.08.022
+- type: conference
+  year: 2025
+  authors: Chiu, S. H., Jasiak, M., Dong, C., Banushi, G., Soga, K., Riemer, M., Katzev, D., Wham, B., Berger, B., Mason, J., & O’Rourke, T.
+  title: Design of distributed fiber optic sensing monitoring system for earthquake-resistant ductile iron pipelines crossing seismic fault
+  venue: Geotechnical Frontiers 2025
+  doi: 10.1061/9780784485996.055
+- type: conference
+  year: 2025
+  authors: Jasiak, M., Chiu, S. H., Wang, C. C., Soga, K., Cha, W., Jang, D. J., ... & Froemel, B.
+  title: Development of novel DFOS-embedded ground anchor for resilient design and construction
+  venue: Geotechnical Frontiers 2025
+  doi: 10.1061/9780784485965.019
+- type: conference
+  year: 2024
+  authors: Chiu, S. H., Soga, K., Takhirov, S. M., Katzev, D., Tanaka, R., & Cha, W.
+  title: Assessment of large-diameter ductile iron pipeline joint to transverse loading using distributed fiber optic sensing
+  venue: Japanese Geotechnical Society Special Publication
+  doi: 10.3208/jgssp.v10.OS-32-04
+- type: conference
+  year: 2024
+  authors: Chiu, S. H., Zhang, Q., Soga, K., Takhirov, S., Cha, W., Katzev, D., & Mason, J.
+  title: Performance evaluation of earthquake resistant ductile iron pipe joints using combined experimental and numerical method
+  venue: Pipelines 2024
+  doi: 10.1061/9780784485583.028
+- type: conference
+  year: 2024
+  authors: Apoji, D., Chiu, S. H., Sweet, T., Katzev, D., & Soga, K.
+  title: Resolving left truncation issues and enabling pipe-specific likelihood of failure models
+  venue: Pipelines 2024
+  doi: 10.1061/9780784485583.041
+- type: conference
+  year: 2024
+  authors: Araica, K., Cicala, G., McLeod, M. P., Soga, K., Jasiak, M., Hubbard, P., Wang, C. C., Yang, Y., Luo, L., Yeskoo, A., & Chiu, S. H.
+  title: Design and installation of distributed fiber optic sensing technology to monitor HDPE pipelines at an earthquake fault crossing
+  venue: Pipelines 2024
+  doi: 10.1061/9780784485569.060
+
+- type: report
+  year: 2026
+  authors: Chiu, S. H., Banushi, G., Takhirov, S., & Soga, K.
+  title: Compression testing and FEA of 8-in. (200-mm) diameter AWWA C900 DR14 iPVC pipe
+  venue: Center for Smart Infrastructure, University of California, Berkeley, CSI Report 2026/03
+  url: https://smartinfrastructure.berkeley.edu/wp-content/uploads/2026/08/CSI_iPVC_CompressionTestFEA_Report-Final-SHC.pdf
+- type: report
+  year: 2026
+  authors: Chiu, S. H., Takhirov, S., & Soga, K.
+  title: Tension testing of 8-in. (200-mm) diameter AWWA C900 DR14 iPVC pipe
+  venue: Center for Smart Infrastructure, University of California, Berkeley, CSI Report 2026/02
+  url: https://smartinfrastructure.berkeley.edu/wp-content/uploads/2026/08/CSI_iPVC_TensionTest_Report.pdf
+- type: report
+  year: 2026
+  authors: Chiu, S. H., Banushi, G., Takhirov, S., & Soga, K.
+  title: Four-point bending testing of 8-in. (200-mm) diameter AWWA C900 DR14 iPVC pipe with ReiberLok
+  venue: Center for Smart Infrastructure, University of California, Berkeley, CSI Report 2026/01
+  url: https://smartinfrastructure.berkeley.edu/wp-content/uploads/2026/08/CSI_iPVC_4ptTest_ReiberLok_Report.pdf
+- type: report
+  year: 2025
+  authors: Chiu, S. H., Takhirov, S., & Soga, K.
+  title: Four-point bending testing of 36-in. (900-mm) diameter earthquake resistant ductile iron pipe (ERDIP)
+  venue: Center for Smart Infrastructure, University of California, Berkeley, CSI Report 2025/02
+  url: https://smartinfrastructure.berkeley.edu/wp-content/uploads/2025/09/CSI_36ERDIP_4PointTest_Report.pdf
+- type: report
+  year: 2025
+  authors: Chiu, S. H., Takhirov, S., & Soga, K.
+  title: Four-point bending testing of 48-in. (1200-mm) diameter high deflection and high pressure restraint (HDSS) pipe
+  venue: Center for Smart Infrastructure, University of California, Berkeley, CSI Report 2025/01
+  url: https://smartinfrastructure.berkeley.edu/wp-content/uploads/2025/02/CSI_48HDSS_4PointTest_Report_Test2.pdf
+- type: report
+  year: 2024
+  authors: Chiu, S. H., Takhirov, S., & Soga, K.
+  title: Tension testing of 8-in. (200-mm) diameter TR-XTREME ductile iron pipe with HDSS Quiklok
+  venue: Center for Smart Infrastructure, University of California, Berkeley, CSI Report 2024/04
+  url: https://smartinfrastructure.berkeley.edu/wp-content/uploads/2025/03/CSI_ERDIP_FieldGroove_TensionTest_Report.pdf
+- type: report
+  year: 2023
+  authors: Chiu, S. H., Takhirov, S., & Soga, K.
+  title: Four-point bending testing of 24-in. (600-mm) diameter NS-type ductile iron pipe
+  venue: Center for Smart Infrastructure, University of California, Berkeley, CSI Report 2023/05
+  url: https://smartinfrastructure.berkeley.edu/wp-content/uploads/2024/03/CSI_kubota_4PointTest_Report.pdf
+- type: report
+  year: 2023
+  authors: Chiu, S. H., Zhang, Q., Takhirov, S., & Soga, K.
+  title: Four-point bending testing of 8-in. (200-mm) diameter TR-XTREME ductile iron pipe
+  venue: Center for Smart Infrastructure, University of California, Berkeley, CSI Report 2023/04
+  url: https://smartinfrastructure.berkeley.edu/wp-content/uploads/2024/06/CSI_ERDIP_4PointBendingTest_Report.pdf
+- type: report
+  year: 2023
+  authors: Chiu, S. H., Takhirov, S., & Soga, K.
+  title: Four-point bending testing of 8-in. (200-mm) diameter AWWA C900 DR14 iPVC pipe
+  venue: Center for Smart Infrastructure, University of California, Berkeley, CSI Report 2023/03
+  url: https://smartinfrastructure.berkeley.edu/wp-content/uploads/2024/03/CSI_iPVC_4PointTest_Report-1.pdf
+- type: report
+  year: 2023
+  authors: Chiu, S. H., Zhang, Q., Takhirov, S., & Soga, K.
+  title: Biaxial tension testing of 8-in. (200-mm) diameter TR-XTREME ductile iron pipe
+  venue: Center for Smart Infrastructure, University of California, Berkeley, CSI Report 2023/02
+  url: https://smartinfrastructure.berkeley.edu/wp-content/uploads/2024/03/CSI_ERDIP_Bi-axial_Tension_Test_Report.pdf
+- type: report
+  year: 2023
+  authors: Chiu, S. H., Zhang, Q., Takhirov, S., & Soga, K.
+  title: Direct tension testing of 8-in. (200-mm) diameter TR-XTREME ductile iron pipe
+  venue: Center for Smart Infrastructure, University of California, Berkeley, CSI Report 2023/01
+  url: https://smartinfrastructure.berkeley.edu/wp-content/uploads/2024/03/CSI_ERDIP_TensionTest_Report.pdf
